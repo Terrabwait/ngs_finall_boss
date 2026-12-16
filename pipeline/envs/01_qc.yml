@@ -1,0 +1,12 @@
+name: hg001_qc
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - python=3.12
+  - fastqc=0.13.0
+  - fastp=1.4.0
+  - multiqc=1.35
+  - deeptools=4.1.0
+  - seqkit

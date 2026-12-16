@@ -1,0 +1,8 @@
+Sample	BamQC	SnpEff	Bcftools	Samtools	Trim Galore	fastp	FastQC
+Bcftools			1.25				
+FastQC							0.13.0
+QualiMap	2.3						
+Samtools				1.25			
+SnpEff		5.4c					
+Trim Galore					2.6.0		
+fastp						1.4.0	

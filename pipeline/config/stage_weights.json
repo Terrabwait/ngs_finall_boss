@@ -1,0 +1,142 @@
+{
+  "budget_hours": 24,
+  "calibration": {
+    "ema_alpha": 0.45,
+    "min_ratio": 0.25,
+    "max_ratio": 4.0
+  },
+  "stages": [
+    {
+      "id": "00_entrypoints",
+      "label": "Генерация входов в 7 conda-окружений (без activate) и speedseq.config",
+      "base_sec_full": 30,
+      "base_sec_pilot": 15,
+      "unit_type": "fixed",
+      "expected_units_full": 1,
+      "expected_units_pilot": 1,
+      "scalable": false,
+      "peak_ram_gb_est": 0.2
+    },
+    {
+      "id": "01_prepare_inputs",
+      "label": "Проверка загруженных FASTQ/референсов (MD5), seqkit и проверка пар",
+      "base_sec_full": 600,
+      "base_sec_pilot": 90,
+      "unit_type": "library",
+      "expected_units_full": 4,
+      "expected_units_pilot": 1,
+      "scalable": false,
+      "peak_ram_gb_est": 1.0
+    },
+    {
+      "id": "02_qc_raw",
+      "label": "Контроль сырых чтений (FastQC + потоковый fastp QC-only)",
+      "base_sec_full": 1500,
+      "base_sec_pilot": 90,
+      "unit_type": "lane",
+      "expected_units_full": 8,
+      "expected_units_pilot": 1,
+      "scalable": true,
+      "peak_ram_gb_est": 8.0
+    },
+    {
+      "id": "03_trim_galore",
+      "label": "Тримминг Trim Galore v2.6.0 (Rust) + FastQC",
+      "base_sec_full": 2400,
+      "base_sec_pilot": 120,
+      "unit_type": "lane",
+      "expected_units_full": 8,
+      "expected_units_pilot": 1,
+      "scalable": true,
+      "peak_ram_gb_est": 4.0
+    },
+    {
+      "id": "04_build_indices",
+      "label": "Индексация hs37d5 (faidx, dict, DRAGMAP HT, BWA, BED-окна)",
+      "base_sec_full": 4800,
+      "base_sec_pilot": 4800,
+      "unit_type": "fixed",
+      "expected_units_full": 6,
+      "expected_units_pilot": 6,
+      "scalable": false,
+      "peak_ram_gb_est": 40.0
+    },
+    {
+      "id": "05_align_dragmap",
+      "label": "Картирование DRAGMAP (4 библиотеки x 2 лейна) + RG",
+      "base_sec_full": 5400,
+      "base_sec_pilot": 180,
+      "unit_type": "lane",
+      "expected_units_full": 8,
+      "expected_units_pilot": 1,
+      "scalable": true,
+      "peak_ram_gb_est": 40.0
+    },
+    {
+      "id": "06_bam_prep_dragmap",
+      "label": "MarkDuplicates, Qualimap, параллельный BQSR и plotCoverage",
+      "base_sec_full": 5400,
+      "base_sec_pilot": 360,
+      "unit_type": "library",
+      "expected_units_full": 4,
+      "expected_units_pilot": 1,
+      "scalable": true,
+      "peak_ram_gb_est": 64.0
+    },
+    {
+      "id": "07_control_bwa_and_giab",
+      "label": "Контроль BWA-MEM (U1a+U1b) и срез GIAB BAM (chr20)",
+      "base_sec_full": 3600,
+      "base_sec_pilot": 180,
+      "unit_type": "library",
+      "expected_units_full": 2,
+      "expected_units_pilot": 1,
+      "scalable": true,
+      "peak_ram_gb_est": 32.0
+    },
+    {
+      "id": "08_variant_calling_full",
+      "label": "SpeedSeq var (FreeBayes) по аутосомам 1-22 + bcftools norm + hap.py",
+      "base_sec_full": 14400,
+      "base_sec_pilot": 180,
+      "unit_type": "chrom",
+      "expected_units_full": 22,
+      "expected_units_pilot": 1,
+      "scalable": true,
+      "peak_ram_gb_est": 32.0
+    },
+    {
+      "id": "09_tune_and_filter",
+      "label": "Подбор параметров на chr20 (W1/W2) и фильтрация полного VCF",
+      "base_sec_full": 2700,
+      "base_sec_pilot": 240,
+      "unit_type": "fixed",
+      "expected_units_full": 4,
+      "expected_units_pilot": 4,
+      "scalable": true,
+      "peak_ram_gb_est": 32.0
+    },
+    {
+      "id": "10_annotate_snpeff",
+      "label": "Аннотация snpEff (GRCh37.75) и вынос без INFO/ANN",
+      "base_sec_full": 900,
+      "base_sec_pilot": 60,
+      "unit_type": "fixed",
+      "expected_units_full": 1,
+      "expected_units_pilot": 1,
+      "scalable": true,
+      "peak_ram_gb_est": 16.0
+    },
+    {
+      "id": "11_multiqc_summary",
+      "label": "Сборка Custom Content таблиц и итоговый MultiQC",
+      "base_sec_full": 240,
+      "base_sec_pilot": 60,
+      "unit_type": "fixed",
+      "expected_units_full": 1,
+      "expected_units_pilot": 1,
+      "scalable": false,
+      "peak_ram_gb_est": 4.0
+    }
+  ]
+}

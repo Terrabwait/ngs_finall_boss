@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.pdf binary
+*.png binary
+*.svg text eol=lf
+*.sh text eol=lf
+# Empty final fields in tabular exports are significant.
+*.tsv text eol=lf whitespace=-blank-at-eol
+*.py text eol=lf

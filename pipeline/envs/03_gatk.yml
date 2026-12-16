@@ -1,0 +1,11 @@
+name: hg001_gatk
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - gatk4=4.6.2.0
+  - r-base
+  - r-ggplot2
+  - r-gsalib
+  - r-reshape

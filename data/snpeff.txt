@@ -1,0 +1,101 @@
+
+# Summary table
+
+Name , Value
+Genome , GRCh37.75
+Date , 2026-12-07 18:32
+SnpEff_version , SnpEff 5.4c (build 2026-02-23 07:25), by Pablo Cingolani
+Warnings , 1845928
+Number_of_lines_in_input_file, 3876653
+Number_of_variants_before_filter, 3876839
+Number_of_not_variants , 0
+Number_of_variants_processed , 3876818
+Number_of_known_variants (i.e. non-empty ID) , 0, 0%
+Number_of_effects , 12776654
+Genome_total_length ,32036512384
+Genome_effective_length ,2881033286
+Change_rate , 743
+
+# Change rate by chromosome
+
+Chromosome , Length , Changes , Change_rate
+1 , 249250621 , 306393 , 813
+2 , 243199373 , 322584 , 753
+3 , 198022430 , 268561 , 737
+4 , 191154276 , 290461 , 658
+5 , 180915260 , 246710 , 733
+6 , 171115067 , 255258 , 670
+7 , 159138663 , 222041 , 716
+8 , 146364022 , 208570 , 701
+9 , 141213431 , 170452 , 828
+10 , 135534747 , 195356 , 693
+11 , 135006516 , 198177 , 681
+12 , 133851895 , 186853 , 716
+13 , 115169878 , 154155 , 747
+14 , 107349540 , 126348 , 849
+15 , 102531392 , 114284 , 897
+16 , 90354753 , 117287 , 770
+17 , 81195210 , 101804 , 797
+18 , 78077248 , 116048 , 672
+19 , 59128983 , 86788 , 681
+20 , 63025520 , 80985 , 778
+21 , 48129895 , 57889 , 831
+22 , 51304566 , 49814 , 1029
+
+# Variantss by type
+
+Type , Count , Percent
+DEL , 304253 , 7.848008%
+INS , 272872 , 7.038556%
+MIXED , 50335 , 1.298359%
+MNP , 68005 , 1.754145%
+SNP , 3181353 , 82.060932%
+
+# Effects by impact
+
+Type , Count , Percent
+HIGH , 1662 , 0.013008%
+LOW , 46469 , 0.363702%
+MODERATE , 26027 , 0.203707%
+MODIFIER , 12702496 , 99.419582%
+
+# Effects by functional class
+
+Type , Count , Percent
+MISSENSE , 24767 , 45.15982%
+NONSENSE , 137 , 0.249804%
+SILENT , 29939 , 54.590376%
+
+Missense_Silent_ratio, 0.827249
+
+# Count by effects
+
+Type , Count , Percent
+3_prime_UTR_variant , 67226 , 0.525504%
+5_prime_UTR_premature_start_codon_gain_variant , 2483 , 0.01941%
+5_prime_UTR_variant , 18980 , 0.148366%
+bidirectional_gene_fusion , 48 , 0.000375%
+conservative_inframe_deletion , 84 , 0.000657%
+conservative_inframe_insertion , 151 , 0.00118%
+disruptive_inframe_deletion , 238 , 0.00186%
+disruptive_inframe_insertion , 175 , 0.001368%
+downstream_gene_variant , 1215601 , 9.502315%
+frameshift_variant , 408 , 0.003189%
+gene_fusion , 30 , 0.000235%
+initiator_codon_variant , 8 , 0.000063%
+intergenic_region , 1842428 , 14.402202%
+intragenic_variant , 731 , 0.005714%
+intron_variant , 8248444 , 64.477827%
+missense_variant , 25413 , 0.198653%
+non_coding_transcript_exon_variant , 107478 , 0.840152%
+non_coding_transcript_variant , 44 , 0.000344%
+splice_acceptor_variant , 464 , 0.003627%
+splice_donor_variant , 547 , 0.004276%
+splice_region_variant , 15435 , 0.120655%
+start_lost , 52 , 0.000406%
+start_retained_variant , 1 , 0.000008%
+stop_gained , 150 , 0.001173%
+stop_lost , 35 , 0.000274%
+stop_retained_variant , 30 , 0.000235%
+synonymous_variant , 30041 , 0.23483%
+upstream_gene_variant , 1215958 , 9.505105%

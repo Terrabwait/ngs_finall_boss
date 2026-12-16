@@ -1,0 +1,15 @@
+id	category	target_relpath	url	verify_type	expected_checksum	required
+hs37d5_fa_gz	reference	refs/hs37d5.fa.gz	https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/technical/reference/phase2_reference_assembly_sequence/hs37d5.fa.gz	gzip	-	1
+giab_truth_vcf	truth	refs/giab/HG001_GRCh37_1_22_v4.2.1_benchmark.vcf.gz	https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/NA12878_HG001/NISTv4.2.1/GRCh37/HG001_GRCh37_1_22_v4.2.1_benchmark.vcf.gz	gzip	-	1
+giab_truth_tbi	truth	refs/giab/HG001_GRCh37_1_22_v4.2.1_benchmark.vcf.gz.tbi	https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/NA12878_HG001/NISTv4.2.1/GRCh37/HG001_GRCh37_1_22_v4.2.1_benchmark.vcf.gz.tbi	nonempty	-	1
+giab_truth_bed	truth	refs/giab/HG001_GRCh37_1_22_v4.2.1_benchmark.bed	https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/NA12878_HG001/NISTv4.2.1/GRCh37/HG001_GRCh37_1_22_v4.2.1_benchmark.bed	nonempty	-	1
+dbsnp_vcf	known_sites	refs/known_sites/dbsnp_138.b37.vcf.gz	https://storage.googleapis.com/gatk-legacy-bundles/b37/dbsnp_138.b37.vcf.gz	gzip	-	1
+dbsnp_idx	known_sites	refs/known_sites/dbsnp_138.b37.vcf.idx.gz	https://storage.googleapis.com/gatk-legacy-bundles/b37/dbsnp_138.b37.vcf.idx.gz	gzip	-	0
+mills_indels	known_sites	refs/known_sites/Mills_and_1000G_gold_standard.indels.b37.vcf.gz	https://storage.googleapis.com/gatk-legacy-bundles/b37/Mills_and_1000G_gold_standard.indels.b37.vcf.gz	gzip	-	1
+1000g_indels	known_sites	refs/known_sites/1000G_phase1.indels.b37.vcf.gz	https://storage.googleapis.com/gatk-legacy-bundles/b37/1000G_phase1.indels.b37.vcf.gz	gzip	-	1
+ensembl_gtf	annotation	refs/annotation/Homo_sapiens.GRCh37.75.gtf.gz	https://ftp.ensembl.org/pub/release-75/gtf/homo_sapiens/Homo_sapiens.GRCh37.75.gtf.gz	gzip	-	0
+speedseq_ceph18_bed	bed	refs/bed/ceph18.b37.include.2014-01-15.bed	https://raw.githubusercontent.com/hall-lab/speedseq/master/annotations/ceph18.b37.include.2014-01-15.bed	nonempty	-	0
+speedseq_bin	tool	tools/speedseq/bin/speedseq	https://raw.githubusercontent.com/hall-lab/speedseq/master/bin/speedseq	nonempty	-	1
+vawk_bin	tool	tools/speedseq/bin/vawk	https://raw.githubusercontent.com/cc2qe/vawk/master/vawk	nonempty	-	1
+trimgalore_v260_tar	tool	tools/trimgalore/trim_galore-linux-x86_64.tar.gz	https://github.com/FelixKrueger/TrimGalore/releases/download/v2.6.0/trim_galore-linux-x86_64.tar.gz	gzip	-	1
+trimgalore_v260_sha	tool	tools/trimgalore/trim_galore-linux-x86_64.tar.gz.sha256	https://github.com/FelixKrueger/TrimGalore/releases/download/v2.6.0/trim_galore-linux-x86_64.tar.gz.sha256	nonempty	-	1

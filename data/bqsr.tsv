@@ -1,0 +1,7 @@
+event	covariate	phase	observations	weighted_mae	weighted_bias
+Base Substitution	Context	After	682326575	0.360751	0.103649
+Base Substitution	Context	Before	34049276227	2.767795	2.580877
+Base Substitution	Cycle	After	687056284	0.394263	0.190647
+Base Substitution	Cycle	Before	34284630957	2.280043	2.013437
+Base Substitution	QualityScore	After	687056284	0.23334	0.178814
+Base Substitution	QualityScore	Before	34284630957	2.25333	1.193065

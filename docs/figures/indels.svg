@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="270" viewBox="0 0 515.2755905511812 151">
+<rect x="0" y="0" width="515.2755905511812" height="151" fill="#F3F7FA"/>
+<text x="12" y="17" fill="#19364F" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="700">Полнота среди эталонных INDEL, %</text>
+<text x="12" y="37" fill="#19364F" font-size="9.3" font-family="Segoe UI,Arial,sans-serif" font-weight="400">Делеции  1–5</text>
+<rect x="108" y="28" width="343" height="10" fill="#DDE7EE"/>
+<rect x="108" y="28" width="284.48728700000004" height="10" fill="#00756C"/>
+<text x="461" y="37" fill="#00756C" font-size="9" font-family="Segoe UI,Arial,sans-serif" font-weight="700">82,94%</text>
+<text x="12" y="57" fill="#19364F" font-size="9.3" font-family="Segoe UI,Arial,sans-serif" font-weight="400">Делеции  6–15</text>
+<rect x="108" y="48" width="343" height="10" fill="#DDE7EE"/>
+<rect x="108" y="48" width="234.71387100000004" height="10" fill="#00756C"/>
+<text x="461" y="57" fill="#00756C" font-size="9" font-family="Segoe UI,Arial,sans-serif" font-weight="700">68,43%</text>
+<text x="12" y="77" fill="#19364F" font-size="9.3" font-family="Segoe UI,Arial,sans-serif" font-weight="400">Делеции  ≥16</text>
+<rect x="108" y="68" width="343" height="10" fill="#DDE7EE"/>
+<rect x="108" y="68" width="182.32782400000002" height="10" fill="#00756C"/>
+<text x="461" y="77" fill="#00756C" font-size="9" font-family="Segoe UI,Arial,sans-serif" font-weight="700">53,16%</text>
+<text x="12" y="97" fill="#19364F" font-size="9.3" font-family="Segoe UI,Arial,sans-serif" font-weight="400">Вставки  1–5</text>
+<rect x="108" y="88" width="343" height="10" fill="#DDE7EE"/>
+<rect x="108" y="88" width="275.13059" height="10" fill="#B24B28"/>
+<text x="461" y="97" fill="#B24B28" font-size="9" font-family="Segoe UI,Arial,sans-serif" font-weight="700">80,21%</text>
+<text x="12" y="117" fill="#19364F" font-size="9.3" font-family="Segoe UI,Arial,sans-serif" font-weight="400">Вставки  6–15</text>
+<rect x="108" y="108" width="343" height="10" fill="#DDE7EE"/>
+<rect x="108" y="108" width="192.716265" height="10" fill="#B24B28"/>
+<text x="461" y="117" fill="#B24B28" font-size="9" font-family="Segoe UI,Arial,sans-serif" font-weight="700">56,19%</text>
+<text x="12" y="137" fill="#19364F" font-size="9.3" font-family="Segoe UI,Arial,sans-serif" font-weight="400">Вставки  ≥16</text>
+<rect x="108" y="128" width="343" height="10" fill="#DDE7EE"/>
+<rect x="108" y="128" width="90.942677" height="10" fill="#B24B28"/>
+<text x="461" y="137" fill="#B24B28" font-size="9" font-family="Segoe UI,Arial,sans-serif" font-weight="700">26,51%</text>
+</svg>

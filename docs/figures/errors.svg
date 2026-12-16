@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="207" viewBox="0 0 515.2755905511812 116">
+<rect x="0" y="0" width="515.2755905511812" height="116" fill="#F3F7FA"/>
+<text x="12" y="17" fill="#19364F" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="700">Изменение числа ошибок на аутосомах</text>
+<text x="323" y="17" fill="#00756C" font-size="9" font-family="Segoe UI,Arial,sans-serif" font-weight="700">меньше FP</text>
+<text x="405" y="17" fill="#B24B28" font-size="9" font-family="Segoe UI,Arial,sans-serif" font-weight="700">больше FN</text>
+<text x="13" y="44" fill="#19364F" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="700">SNP</text>
+<rect x="71" y="29" width="72.372" height="10" fill="#00756C"/>
+<text x="149.372" y="38" fill="#00756C" font-size="9" font-family="Segoe UI,Arial,sans-serif" font-weight="700">−1 467</text>
+<rect x="71" y="44" width="355.84133333333335" height="10" fill="#B24B28"/>
+<text x="432.84133333333335" y="53" fill="#B24B28" font-size="9" font-family="Segoe UI,Arial,sans-serif" font-weight="700">+7 213</text>
+<text x="13" y="85" fill="#19364F" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="700">INDEL</text>
+<rect x="71" y="70" width="79.52533333333334" height="10" fill="#00756C"/>
+<text x="156.52533333333332" y="79" fill="#00756C" font-size="9" font-family="Segoe UI,Arial,sans-serif" font-weight="700">−1 612</text>
+<rect x="71" y="85" width="143.90533333333335" height="10" fill="#B24B28"/>
+<text x="220.90533333333335" y="94" fill="#B24B28" font-size="9" font-family="Segoe UI,Arial,sans-serif" font-weight="700">+2 917</text>
+</svg>

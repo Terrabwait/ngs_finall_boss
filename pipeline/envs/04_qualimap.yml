@@ -1,0 +1,7 @@
+name: hg001_qualimap
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - qualimap=2.3

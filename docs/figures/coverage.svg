@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="245" viewBox="0 0 515.2755905511812 137">
+<rect x="0" y="0" width="515.2755905511812" height="137" fill="#F3F7FA"/>
+<text x="12" y="17" fill="#19364F" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="700">Охват по Qualimap после MarkDuplicates, % референса</text>
+<text x="12" y="37" fill="#19364F" font-size="9.3" font-family="Segoe UI,Arial,sans-serif" font-weight="400">Глубина ≥1×</text>
+<rect x="108" y="28" width="343" height="10" fill="#DDE7EE"/>
+<rect x="108" y="28" width="340.3932" height="10" fill="#19364F"/>
+<text x="461" y="37" fill="#19364F" font-size="9" font-family="Segoe UI,Arial,sans-serif" font-weight="700">99,24%</text>
+<text x="12" y="57" fill="#19364F" font-size="9.3" font-family="Segoe UI,Arial,sans-serif" font-weight="400">Глубина ≥5×</text>
+<rect x="108" y="48" width="343" height="10" fill="#DDE7EE"/>
+<rect x="108" y="48" width="334.32210000000003" height="10" fill="#19364F"/>
+<text x="461" y="57" fill="#19364F" font-size="9" font-family="Segoe UI,Arial,sans-serif" font-weight="700">97,47%</text>
+<text x="12" y="77" fill="#19364F" font-size="9.3" font-family="Segoe UI,Arial,sans-serif" font-weight="400">Глубина ≥10×</text>
+<rect x="108" y="68" width="343" height="10" fill="#DDE7EE"/>
+<rect x="108" y="68" width="256.4954" height="10" fill="#00756C"/>
+<text x="461" y="77" fill="#00756C" font-size="9" font-family="Segoe UI,Arial,sans-serif" font-weight="700">74,78%</text>
+<text x="12" y="97" fill="#19364F" font-size="9.3" font-family="Segoe UI,Arial,sans-serif" font-weight="400">Глубина ≥20×</text>
+<rect x="108" y="88" width="343" height="10" fill="#DDE7EE"/>
+<rect x="108" y="88" width="19.379500000000004" height="10" fill="#19364F"/>
+<text x="461" y="97" fill="#19364F" font-size="9" font-family="Segoe UI,Arial,sans-serif" font-weight="700">5,65%</text>
+<text x="12" y="117" fill="#19364F" font-size="9.3" font-family="Segoe UI,Arial,sans-serif" font-weight="400">Глубина ≥30×</text>
+<rect x="108" y="108" width="343" height="10" fill="#DDE7EE"/>
+<rect x="108" y="108" width="0.6174000000000001" height="10" fill="#19364F"/>
+<text x="461" y="117" fill="#19364F" font-size="9" font-family="Segoe UI,Arial,sans-serif" font-weight="700">0,18%</text>
+</svg>
