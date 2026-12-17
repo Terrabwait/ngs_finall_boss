@@ -1,4 +1,4 @@
-"""Build the project report and companion notes with vector figures."""
+"""Build the project report with vector figures."""
 from charts import HEIGHTS, plot
 import csv
 import os
@@ -202,5 +202,3 @@ def build(src, target, series):
 
 if __name__=="__main__":
     build("REPORT.md","HG001.pdf","HG001    /    РЕЗУЛЬТАТЫ")
-    if (docs/"THEORY.md").exists():
-        build("THEORY.md","NGS-questions.pdf","NGS    /    КОЛЛОКВИУМ")
