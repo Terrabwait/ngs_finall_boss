@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="264" viewBox="0 0 515.2755905511812 148">
+<rect x="0" y="0" width="515.2755905511812" height="148" fill="#F3F7FA"/>
+<text x="12" y="17" fill="#19364F" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="700">Средняя F1 на W1 при изменении DP и QUAL, %</text>
+<text x="13" y="63" fill="#19364F" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="700">DP ≥ 2</text>
+<text x="130" y="36" fill="#19364F" font-size="9.5" font-family="Segoe UI,Arial,sans-serif" font-weight="700">QUAL ≥ 1</text>
+<rect x="95" y="45" width="130" height="27" fill="#C6E5E1"/>
+<text x="140" y="63" fill="#19364F" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="700">90,693</text>
+<text x="265" y="36" fill="#19364F" font-size="9.5" font-family="Segoe UI,Arial,sans-serif" font-weight="700">QUAL ≥ 10</text>
+<rect x="230" y="45" width="130" height="27" fill="#DFE9EF"/>
+<text x="275" y="63" fill="#19364F" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="700">89,785</text>
+<text x="400" y="36" fill="#19364F" font-size="9.5" font-family="Segoe UI,Arial,sans-serif" font-weight="700">QUAL ≥ 20</text>
+<rect x="365" y="45" width="130" height="27" fill="#DFE9EF"/>
+<text x="410" y="63" fill="#19364F" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="700">89,494</text>
+<text x="13" y="94" fill="#19364F" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="700">DP ≥ 4</text>
+<rect x="95" y="76" width="130" height="27" fill="#00756C"/>
+<text x="140" y="94" fill="#FFFFFF" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="700">90,849</text>
+<rect x="230" y="76" width="130" height="27" fill="#DFE9EF"/>
+<text x="275" y="94" fill="#19364F" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="700">89,939</text>
+<rect x="365" y="76" width="130" height="27" fill="#DFE9EF"/>
+<text x="410" y="94" fill="#19364F" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="700">89,646</text>
+<text x="13" y="125" fill="#19364F" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="700">DP ≥ 6</text>
+<rect x="95" y="107" width="130" height="27" fill="#DFE9EF"/>
+<text x="140" y="125" fill="#19364F" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="700">89,790</text>
+<rect x="230" y="107" width="130" height="27" fill="#F5DED4"/>
+<text x="275" y="125" fill="#19364F" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="700">88,886</text>
+<rect x="365" y="107" width="130" height="27" fill="#F5DED4"/>
+<text x="410" y="125" fill="#19364F" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="700">88,639</text>
+</svg>

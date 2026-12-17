@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="243" viewBox="0 0 515.2755905511812 136">
+<rect x="0" y="0" width="515.2755905511812" height="136" fill="#F3F7FA"/>
+<text x="12" y="17" fill="#19364F" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="700">Время картирования и сортировки общих групп, мин</text>
+<text x="100" y="33" fill="#00756C" font-size="9" font-family="Segoe UI,Arial,sans-serif" font-weight="700">DRAGMAP</text>
+<text x="12" y="50" fill="#19364F" font-size="9" font-family="Segoe UI,Arial,sans-serif" font-weight="400">U1a_L001</text>
+<rect x="100" y="41" width="138.88" height="10" fill="#00756C"/>
+<text x="251" y="50" fill="#00756C" font-size="9" font-family="Segoe UI,Arial,sans-serif" font-weight="700">22,4</text>
+<text x="12" y="73" fill="#19364F" font-size="9" font-family="Segoe UI,Arial,sans-serif" font-weight="400">U1a_L002</text>
+<rect x="100" y="64" width="137.53666666666666" height="10" fill="#00756C"/>
+<text x="251" y="73" fill="#00756C" font-size="9" font-family="Segoe UI,Arial,sans-serif" font-weight="700">22,2</text>
+<text x="12" y="96" fill="#19364F" font-size="9" font-family="Segoe UI,Arial,sans-serif" font-weight="400">U1b_L001</text>
+<rect x="100" y="87" width="137.22666666666666" height="10" fill="#00756C"/>
+<text x="251" y="96" fill="#00756C" font-size="9" font-family="Segoe UI,Arial,sans-serif" font-weight="700">22,1</text>
+<text x="12" y="119" fill="#19364F" font-size="9" font-family="Segoe UI,Arial,sans-serif" font-weight="400">U1b_L002</text>
+<rect x="100" y="110" width="131.85333333333332" height="10" fill="#00756C"/>
+<text x="251" y="119" fill="#00756C" font-size="9" font-family="Segoe UI,Arial,sans-serif" font-weight="700">21,3</text>
+<text x="300" y="33" fill="#19364F" font-size="9" font-family="Segoe UI,Arial,sans-serif" font-weight="700">BWA-MEM</text>
+<rect x="300" y="41" width="126.89333333333333" height="10" fill="#19364F"/>
+<text x="451" y="50" fill="#19364F" font-size="9" font-family="Segoe UI,Arial,sans-serif" font-weight="700">20,5</text>
+<rect x="300" y="64" width="122.24333333333333" height="10" fill="#19364F"/>
+<text x="451" y="73" fill="#19364F" font-size="9" font-family="Segoe UI,Arial,sans-serif" font-weight="700">19,7</text>
+<rect x="300" y="87" width="117.59333333333332" height="10" fill="#19364F"/>
+<text x="451" y="96" fill="#19364F" font-size="9" font-family="Segoe UI,Arial,sans-serif" font-weight="700">19,0</text>
+<rect x="300" y="110" width="116.45666666666668" height="10" fill="#19364F"/>
+<text x="451" y="119" fill="#19364F" font-size="9" font-family="Segoe UI,Arial,sans-serif" font-weight="700">18,8</text>
+</svg>

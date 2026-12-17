@@ -8,6 +8,7 @@ __pycache__/
 *.sam
 *.vcf*
 *.bcf*
+!data/*.bcftools_stats.txt
 *.runinfo.json
 *.log
 .env

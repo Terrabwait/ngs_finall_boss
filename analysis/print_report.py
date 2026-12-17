@@ -1,4 +1,5 @@
-"""Build printable reports from Markdown, plus three vector charts. Requires reportlab."""
+"""Build the project report and companion notes with vector figures."""
+from charts import HEIGHTS, plot
 import csv
 import os
 import posixpath
@@ -33,7 +34,7 @@ def read(name):
 
 def draw_chart(can, path, y):
     key = path.stem
-    chart_height = dict(errors=116, coverage=137, indels=151)[key]
+    chart_height = HEIGHTS[key]
     svg = [f'<svg xmlns="http://www.w3.org/2000/svg" width="920" height="{round(chart_height*920/w)}" viewBox="0 0 {w} {chart_height}">']
     def rect(l,t,b,h,col):
         can.setFillColor(colors.HexColor(col))
@@ -45,7 +46,16 @@ def draw_chart(can, path, y):
         can.drawString(x+l,y-t,s)
         svg.append(f'<text x="{l}" y="{t}" fill="{col}" font-size="{size}" font-family="Segoe UI,Arial,sans-serif" font-weight="{700 if strong else 400}">{escape(s)}</text>')
     rect(0,0,w,chart_height,"#F3F7FA")
-    if key=="errors":
+    if key not in {"errors", "indels", "coverage"}:
+        def line(a,b,c,d,col,weight=1):
+            can.saveState()
+            can.setStrokeColor(colors.HexColor(col))
+            can.setLineWidth(weight)
+            can.line(x+a,y-b,x+c,y-d)
+            can.restoreState()
+            svg.append(f'<line x1="{a}" y1="{b}" x2="{c}" y2="{d}" stroke="{col}" stroke-width="{weight}"/>')
+        plot(key, read, root/"data", rect, label, line)
+    elif key=="errors":
         rows = {(r["run"],r["Type"]):r for r in read("benchmarks") if r["Filter"]=="PASS"}
         label(12,17,"Изменение числа ошибок на аутосомах",blue,10,True)
         label(323,17,"меньше FP",green,9,True)
@@ -148,7 +158,7 @@ def build(src, target, series):
                     if render:
                         y=draw_chart(can,path,y)
                     else:
-                        y-=dict(errors=116,coverage=137,indels=151)[path.stem]+11
+                        y-=HEIGHTS[path.stem]+11
                 else:
                     if b.startswith("## "):
                         spec=(20.5,26,blue,"Bold")

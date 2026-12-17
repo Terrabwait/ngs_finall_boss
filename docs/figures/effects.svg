@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="225" viewBox="0 0 515.2755905511812 126">
+<rect x="0" y="0" width="515.2755905511812" height="126" fill="#F3F7FA"/>
+<text x="12" y="17" fill="#19364F" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="700">Четыре частых типа последствий в SnpEff, % от всех эффектов</text>
+<text x="12" y="40.625" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="400">Интрон</text>
+<rect x="141" y="32.625" width="295" height="10" fill="#DFE9EF"/>
+<rect x="141" y="32.625" width="272.0688821524455" height="10" fill="#00756C"/>
+<text x="446" y="40.625" fill="#00756C" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="700">64,56%</text>
+<text x="12" y="63.875" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="400">Межгенная область</text>
+<rect x="141" y="55.875" width="295" height="10" fill="#DFE9EF"/>
+<rect x="141" y="55.875" width="60.7711377329307" height="10" fill="#19364F"/>
+<text x="446" y="63.875" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="700">14,42%</text>
+<text x="12" y="87.125" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="400">Перед геном</text>
+<rect x="141" y="79.125" width="295" height="10" fill="#DFE9EF"/>
+<rect x="141" y="79.125" width="40.10748376352235" height="10" fill="#496075"/>
+<text x="446" y="87.125" fill="#496075" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="700">9,52%</text>
+<text x="12" y="110.375" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="400">После гена</text>
+<rect x="141" y="102.375" width="295" height="10" fill="#DFE9EF"/>
+<rect x="141" y="102.375" width="40.095708380076886" height="10" fill="#496075"/>
+<text x="446" y="110.375" fill="#496075" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="700">9,51%</text>
+</svg>

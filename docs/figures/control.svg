@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="234" viewBox="0 0 515.2755905511812 131">
+<rect x="0" y="0" width="515.2755905511812" height="131" fill="#F3F7FA"/>
+<text x="12" y="17" fill="#19364F" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="700">Окно W1  /  Доля позиций с глубиной ≥10×</text>
+<text x="12" y="41.25" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="400">DRAGMAP · U1a + U1b</text>
+<rect x="155" y="33.25" width="281" height="10" fill="#DFE9EF"/>
+<rect x="155" y="33.25" width="30.4885" height="10" fill="#19364F"/>
+<text x="446" y="41.25" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="700">10,85%</text>
+<text x="12" y="65.75" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="400">BWA-MEM · U1a + U1b</text>
+<rect x="155" y="57.75" width="281" height="10" fill="#DFE9EF"/>
+<rect x="155" y="57.75" width="30.4885" height="10" fill="#19364F"/>
+<text x="446" y="65.75" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="700">10,85%</text>
+<text x="12" y="90.25" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="400">DRAGMAP · 4 библиотеки</text>
+<rect x="155" y="82.25" width="281" height="10" fill="#DFE9EF"/>
+<rect x="155" y="82.25" width="212.0145" height="10" fill="#00756C"/>
+<text x="446" y="90.25" fill="#00756C" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="700">75,45%</text>
+<text x="12" y="114.75" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="400">Контроль GIAB</text>
+<rect x="155" y="106.75" width="281" height="10" fill="#DFE9EF"/>
+<rect x="155" y="106.75" width="280.8314" height="10" fill="#496075"/>
+<text x="446" y="114.75" fill="#496075" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="700">99,94%</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="280" viewBox="0 0 515.2755905511812 157">
+<rect x="0" y="0" width="515.2755905511812" height="157" fill="#F3F7FA"/>
+<text x="12" y="17" fill="#19364F" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="700">deepTools  /  Доля выбранных позиций по глубине, %</text>
+<text x="12" y="39.333333333333336" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="400">0</text>
+<rect x="70" y="31.333333333333336" width="366" height="10" fill="#DFE9EF"/>
+<rect x="70" y="31.333333333333336" width="71.8309002457415" height="10" fill="#B24B28"/>
+<text x="446" y="39.333333333333336" fill="#B24B28" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="700">9,81%</text>
+<text x="12" y="60.0" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="400">1–4</text>
+<rect x="70" y="52.0" width="366" height="10" fill="#DFE9EF"/>
+<rect x="70" y="52.0" width="11.918515393336385" height="10" fill="#B24B28"/>
+<text x="446" y="60.0" fill="#B24B28" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="700">1,63%</text>
+<text x="12" y="80.66666666666667" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="400">5–9</text>
+<rect x="70" y="72.66666666666667" width="366" height="10" fill="#DFE9EF"/>
+<rect x="70" y="72.66666666666667" width="149.77474161149647" height="10" fill="#B24B28"/>
+<text x="446" y="80.66666666666667" fill="#B24B28" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="700">20,46%</text>
+<text x="12" y="101.33333333333334" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="400">10–14</text>
+<rect x="70" y="93.33333333333334" width="366" height="10" fill="#DFE9EF"/>
+<rect x="70" y="93.33333333333334" width="299.4902053311312" height="10" fill="#00756C"/>
+<text x="446" y="101.33333333333334" fill="#00756C" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="700">40,91%</text>
+<text x="12" y="122.0" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="400">15–19</text>
+<rect x="70" y="114.0" width="366" height="10" fill="#DFE9EF"/>
+<rect x="70" y="114.0" width="160.8165296659395" height="10" fill="#00756C"/>
+<text x="446" y="122.0" fill="#00756C" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="700">21,97%</text>
+<text x="12" y="142.66666666666669" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="400">≥20</text>
+<rect x="70" y="134.66666666666669" width="366" height="10" fill="#DFE9EF"/>
+<rect x="70" y="134.66666666666669" width="38.16910775235493" height="10" fill="#00756C"/>
+<text x="446" y="142.66666666666669" fill="#00756C" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="700">5,21%</text>
+</svg>

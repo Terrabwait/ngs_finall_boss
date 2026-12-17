@@ -86,6 +86,14 @@ def main(bundle, out):
         profile.append(r)
     save(out / "resources.tsv", profile)
     log = (bundle / "logs/pipeline.log").read_text(encoding="utf-8")
+    save(out / "disk.tsv", (dict(local_time=t, stage=stage, free_gb=gb)
+         for t, stage, gb in re.findall(r"^\[([\d: -]+)\] \[ETA\].*?cur=([^: ]+).*?disk_free=([\d.]+)GB", log, re.M)))
+    save(out / "entrypoints.tsv", ({key: r[key] for key in ("name", "env_key", "mode", "kind")}
+         for r in rows(bundle / "logs/entrypoints_report.tsv")))
+    milestones = ("VERIFY_MD5=", "Проверка парности", "уже построен", "AnalyzeCovariates PDF", "в нормализованном VCF")
+    selected = [re.sub(r"/home/[^ ]+?/(refs/)", r"\1", line.rstrip())
+                for line in log.splitlines() if any(token in line for token in milestones)]
+    (out / "processing.txt").write_text("\n".join(selected) + "\n", encoding="utf-8", newline="\n")
     events = re.findall(r"^\[([\d: -]+)\].*?(СТАРТ ЭТАПА|ЗАВЕРШЁН ЭТАП|Пайплайн остановлен с кодом):? ([\w]+)(?: за (\d+)с)?", log, re.M)
     save(out / "timeline.tsv", (dict(local_time=t, action=a, stage_or_status=s, seconds=d) for t, a, s, d in events))
     save(out / "input_check.tsv", (dict(zip(["kind","id","requirement","status","bytes"],list(r.values())[:5]))

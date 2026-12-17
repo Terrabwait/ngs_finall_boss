@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="225" viewBox="0 0 515.2755905511812 126">
+<rect x="0" y="0" width="515.2755905511812" height="126" fill="#F3F7FA"/>
+<text x="12" y="17" fill="#19364F" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="700">Полнота PASS относительно границ доверенных интервалов, %</text>
+<text x="12" y="40.625" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="400">SNP · у границы</text>
+<rect x="147" y="32.625" width="289" height="10" fill="#DFE9EF"/>
+<rect x="147" y="32.625" width="222.868997" height="10" fill="#B24B28"/>
+<text x="446" y="40.625" fill="#B24B28" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="700">77,12%</text>
+<text x="12" y="63.875" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="400">SNP · внутри</text>
+<rect x="147" y="55.875" width="289" height="10" fill="#DFE9EF"/>
+<rect x="147" y="55.875" width="264.665333" height="10" fill="#00756C"/>
+<text x="446" y="63.875" fill="#00756C" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="700">91,58%</text>
+<text x="12" y="87.125" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="400">INDEL · у границы</text>
+<rect x="147" y="79.125" width="289" height="10" fill="#DFE9EF"/>
+<rect x="147" y="79.125" width="212.53811400000004" height="10" fill="#B24B28"/>
+<text x="446" y="87.125" fill="#B24B28" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="700">73,54%</text>
+<text x="12" y="110.375" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="400">INDEL · внутри</text>
+<rect x="147" y="102.375" width="289" height="10" fill="#DFE9EF"/>
+<rect x="147" y="102.375" width="232.42738300000002" height="10" fill="#00756C"/>
+<text x="446" y="110.375" fill="#00756C" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="700">80,42%</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="261" viewBox="0 0 515.2755905511812 146">
+<rect x="0" y="0" width="515.2755905511812" height="146" fill="#F3F7FA"/>
+<text x="12" y="17" fill="#19364F" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="700">bcftools  /  Доля записей VCF по глубине DP, %</text>
+<text x="12" y="40.3" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="400">2–3</text>
+<rect x="70" y="32.3" width="366" height="10" fill="#DFE9EF"/>
+<rect x="70" y="32.3" width="6.4012775969373585" height="10" fill="#B24B28"/>
+<text x="446" y="40.3" fill="#B24B28" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="700">0,87%</text>
+<text x="12" y="62.900000000000006" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="400">4–9</text>
+<rect x="70" y="54.900000000000006" width="366" height="10" fill="#DFE9EF"/>
+<rect x="70" y="54.900000000000006" width="193.9545004414891" height="10" fill="#00756C"/>
+<text x="446" y="62.900000000000006" fill="#00756C" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="700">26,50%</text>
+<text x="12" y="85.5" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="400">10–14</text>
+<rect x="70" y="77.5" width="366" height="10" fill="#DFE9EF"/>
+<rect x="70" y="77.5" width="331.5086111653532" height="10" fill="#00756C"/>
+<text x="446" y="85.5" fill="#00756C" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="700">45,29%</text>
+<text x="12" y="108.10000000000001" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="400">15–19</text>
+<rect x="70" y="100.10000000000001" width="366" height="10" fill="#DFE9EF"/>
+<rect x="70" y="100.10000000000001" width="164.54329133920422" height="10" fill="#00756C"/>
+<text x="446" y="108.10000000000001" fill="#00756C" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="700">22,48%</text>
+<text x="12" y="130.7" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="400">≥20</text>
+<rect x="70" y="122.7" width="366" height="10" fill="#DFE9EF"/>
+<rect x="70" y="122.7" width="35.592319457016146" height="10" fill="#00756C"/>
+<text x="446" y="130.7" fill="#00756C" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="700">4,86%</text>
+</svg>

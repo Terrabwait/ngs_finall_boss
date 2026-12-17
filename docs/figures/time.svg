@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="318" viewBox="0 0 515.2755905511812 178">
+<rect x="0" y="0" width="515.2755905511812" height="178" fill="#F3F7FA"/>
+<text x="12" y="17" fill="#19364F" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="700">Суммарное время этапов с учётом повторов, мин</text>
+<text x="12" y="39.35714285714286" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="400">07  Контроль BAM</text>
+<rect x="142" y="31.35714285714286" width="294" height="10" fill="#DFE9EF"/>
+<rect x="142" y="31.35714285714286" width="290.3348" height="10" fill="#00756C"/>
+<text x="446" y="39.35714285714286" fill="#00756C" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="700">246,9</text>
+<text x="12" y="60.07142857142857" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="400">05  DRAGMAP</text>
+<rect x="142" y="52.07142857142857" width="294" height="10" fill="#DFE9EF"/>
+<rect x="142" y="52.07142857142857" width="223.9496" height="10" fill="#00756C"/>
+<text x="446" y="60.07142857142857" fill="#00756C" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="700">190,4</text>
+<text x="12" y="80.78571428571429" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="400">06  Подготовка BAM</text>
+<rect x="142" y="72.78571428571429" width="294" height="10" fill="#DFE9EF"/>
+<rect x="142" y="72.78571428571429" width="138.3368" height="10" fill="#00756C"/>
+<text x="446" y="80.78571428571429" fill="#00756C" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="700">117,6</text>
+<text x="12" y="101.5" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="400">09  Подбор фильтра</text>
+<rect x="142" y="93.5" width="294" height="10" fill="#DFE9EF"/>
+<rect x="142" y="93.5" width="112.896" height="10" fill="#19364F"/>
+<text x="446" y="101.5" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="700">96,0</text>
+<text x="12" y="122.21428571428572" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="400">08  Вызов вариантов</text>
+<rect x="142" y="114.21428571428572" width="294" height="10" fill="#DFE9EF"/>
+<rect x="142" y="114.21428571428572" width="106.5064" height="10" fill="#19364F"/>
+<text x="446" y="122.21428571428572" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="700">90,6</text>
+<text x="12" y="142.92857142857144" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="400">00–04  Подготовка</text>
+<rect x="142" y="134.92857142857144" width="294" height="10" fill="#DFE9EF"/>
+<rect x="142" y="134.92857142857144" width="61.7008" height="10" fill="#19364F"/>
+<text x="446" y="142.92857142857144" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="700">52,5</text>
+<text x="12" y="163.64285714285714" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="400">10–11  Аннотация и QC</text>
+<rect x="142" y="155.64285714285714" width="294" height="10" fill="#DFE9EF"/>
+<rect x="142" y="155.64285714285714" width="36.2404" height="10" fill="#19364F"/>
+<text x="446" y="163.64285714285714" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="700">30,8</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="241" viewBox="0 0 515.2755905511812 135">
+<rect x="0" y="0" width="515.2755905511812" height="135" fill="#F3F7FA"/>
+<text x="12" y="17" fill="#19364F" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="700">Доля исключённых пар, % от входа каждой дорожки</text>
+<text x="13" y="46" fill="#19364F" font-size="9.5" font-family="Segoe UI,Arial,sans-serif" font-weight="700">U1a</text>
+<text x="70" y="31" fill="#00756C" font-size="8.6" font-family="Segoe UI,Arial,sans-serif" font-weight="700">L001</text>
+<rect x="70" y="38" width="155" height="9" fill="#D5E2EA"/>
+<rect x="70" y="38" width="142.51308245900717" height="9" fill="#00756C"/>
+<text x="231" y="46" fill="#00756C" font-size="9" font-family="Segoe UI,Arial,sans-serif" font-weight="700">3,22%</text>
+<text x="290" y="31" fill="#19364F" font-size="8.6" font-family="Segoe UI,Arial,sans-serif" font-weight="700">L002</text>
+<rect x="290" y="38" width="155" height="9" fill="#D5E2EA"/>
+<rect x="290" y="38" width="147.16136389704909" height="9" fill="#19364F"/>
+<text x="451" y="46" fill="#19364F" font-size="9" font-family="Segoe UI,Arial,sans-serif" font-weight="700">3,32%</text>
+<text x="13" y="70" fill="#19364F" font-size="9.5" font-family="Segoe UI,Arial,sans-serif" font-weight="700">U1b</text>
+<rect x="70" y="62" width="155" height="9" fill="#D5E2EA"/>
+<rect x="70" y="62" width="100.06346921445676" height="9" fill="#00756C"/>
+<text x="231" y="70" fill="#00756C" font-size="9" font-family="Segoe UI,Arial,sans-serif" font-weight="700">2,26%</text>
+<rect x="290" y="62" width="155" height="9" fill="#D5E2EA"/>
+<rect x="290" y="62" width="102.43455979154153" height="9" fill="#19364F"/>
+<text x="451" y="70" fill="#19364F" font-size="9" font-family="Segoe UI,Arial,sans-serif" font-weight="700">2,31%</text>
+<text x="13" y="94" fill="#19364F" font-size="9.5" font-family="Segoe UI,Arial,sans-serif" font-weight="700">U2a</text>
+<rect x="70" y="86" width="155" height="9" fill="#D5E2EA"/>
+<rect x="70" y="86" width="121.3178505689584" height="9" fill="#00756C"/>
+<text x="231" y="94" fill="#00756C" font-size="9" font-family="Segoe UI,Arial,sans-serif" font-weight="700">2,74%</text>
+<rect x="290" y="86" width="155" height="9" fill="#D5E2EA"/>
+<rect x="290" y="86" width="125.36459250915553" height="9" fill="#19364F"/>
+<text x="451" y="94" fill="#19364F" font-size="9" font-family="Segoe UI,Arial,sans-serif" font-weight="700">2,83%</text>
+<text x="13" y="118" fill="#19364F" font-size="9.5" font-family="Segoe UI,Arial,sans-serif" font-weight="700">U2b</text>
+<rect x="70" y="110" width="155" height="9" fill="#D5E2EA"/>
+<rect x="70" y="110" width="106.95296845117794" height="9" fill="#00756C"/>
+<text x="231" y="118" fill="#00756C" font-size="9" font-family="Segoe UI,Arial,sans-serif" font-weight="700">2,42%</text>
+<rect x="290" y="110" width="155" height="9" fill="#D5E2EA"/>
+<rect x="290" y="110" width="111.10952802305117" height="9" fill="#19364F"/>
+<text x="451" y="118" fill="#19364F" font-size="9" font-family="Segoe UI,Arial,sans-serif" font-weight="700">2,51%</text>
+</svg>

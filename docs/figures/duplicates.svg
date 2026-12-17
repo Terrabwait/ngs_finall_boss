@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="223" viewBox="0 0 515.2755905511812 125">
+<rect x="0" y="0" width="515.2755905511812" height="125" fill="#F3F7FA"/>
+<text x="12" y="17" fill="#19364F" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="700">Дубликаты по Picard, % исследованных чтений основной ветки</text>
+<text x="12" y="40.5" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="400">U1a</text>
+<rect x="70" y="32.5" width="366" height="10" fill="#DFE9EF"/>
+<rect x="70" y="32.5" width="314.39399999999995" height="10" fill="#00756C"/>
+<text x="446" y="40.5" fill="#00756C" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="700">0,1718%</text>
+<text x="12" y="63.5" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="400">U1b</text>
+<rect x="70" y="55.5" width="366" height="10" fill="#DFE9EF"/>
+<rect x="70" y="55.5" width="247.965" height="10" fill="#00756C"/>
+<text x="446" y="63.5" fill="#00756C" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="700">0,1355%</text>
+<text x="12" y="86.5" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="400">U2a</text>
+<rect x="70" y="78.5" width="366" height="10" fill="#DFE9EF"/>
+<rect x="70" y="78.5" width="312.381" height="10" fill="#00756C"/>
+<text x="446" y="86.5" fill="#00756C" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="700">0,1707%</text>
+<text x="12" y="109.5" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="400">U2b</text>
+<rect x="70" y="101.5" width="366" height="10" fill="#DFE9EF"/>
+<rect x="70" y="101.5" width="259.49399999999997" height="10" fill="#00756C"/>
+<text x="446" y="109.5" fill="#00756C" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="700">0,1418%</text>
+</svg>

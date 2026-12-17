@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="311" viewBox="0 0 515.2755905511812 174">
+<rect x="0" y="0" width="515.2755905511812" height="174" fill="#F3F7FA"/>
+<text x="12" y="17" fill="#19364F" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="700">Средняя глубина по полной длине аутосомы, ×</text>
+<line x1="29" y1="146.0" x2="500" y2="146.0" stroke="#D5E2EA" stroke-width="0.65"/>
+<text x="9" y="149.0" fill="#496075" font-size="8" font-family="Segoe UI,Arial,sans-serif" font-weight="400">0</text>
+<line x1="29" y1="105.64285714285714" x2="500" y2="105.64285714285714" stroke="#D5E2EA" stroke-width="0.65"/>
+<text x="9" y="108.64285714285714" fill="#496075" font-size="8" font-family="Segoe UI,Arial,sans-serif" font-weight="400">5</text>
+<line x1="29" y1="65.28571428571429" x2="500" y2="65.28571428571429" stroke="#D5E2EA" stroke-width="0.65"/>
+<text x="9" y="68.28571428571429" fill="#496075" font-size="8" font-family="Segoe UI,Arial,sans-serif" font-weight="400">10</text>
+<line x1="29" y1="33.0" x2="500" y2="33.0" stroke="#D5E2EA" stroke-width="0.65"/>
+<text x="9" y="36.0" fill="#496075" font-size="8" font-family="Segoe UI,Arial,sans-serif" font-weight="400">14</text>
+<rect x="34.0" y="54.47645714285714" width="14" height="91.52354285714286" fill="#00756C"/>
+<rect x="55.2" y="45.65680714285713" width="14" height="100.34319285714287" fill="#00756C"/>
+<rect x="76.4" y="45.12086428571429" width="14" height="100.87913571428571" fill="#00756C"/>
+<rect x="97.6" y="43.73419285714286" width="14" height="102.26580714285714" fill="#00756C"/>
+<rect x="118.8" y="44.266907142857136" width="14" height="101.73309285714286" fill="#00756C"/>
+<rect x="140.0" y="44.893249999999995" width="14" height="101.10675" fill="#00756C"/>
+<rect x="161.2" y="47.0983642857143" width="14" height="98.9016357142857" fill="#00756C"/>
+<rect x="182.4" y="45.03046428571429" width="14" height="100.96953571428571" fill="#00756C"/>
+<rect x="203.6" y="58.701042857142866" width="14" height="87.29895714285713" fill="#00756C"/>
+<rect x="224.79999999999998" y="50.03232857142858" width="14" height="95.96767142857142" fill="#00756C"/>
+<rect x="246.0" y="48.84017857142858" width="14" height="97.15982142857142" fill="#00756C"/>
+<rect x="267.2" y="47.15405714285714" width="14" height="98.84594285714286" fill="#00756C"/>
+<rect x="288.4" y="60.396849999999986" width="14" height="85.60315000000001" fill="#00756C"/>
+<rect x="309.59999999999997" y="62.581785714285715" width="14" height="83.41821428571428" fill="#00756C"/>
+<rect x="330.8" y="66.79579785714284" width="14" height="79.20420214285716" fill="#B24B28"/>
+<rect x="352.0" y="48.456785714285715" width="14" height="97.54321428571428" fill="#00756C"/>
+<rect x="373.2" y="53.36340714285714" width="14" height="92.63659285714286" fill="#00756C"/>
+<rect x="394.4" y="48.72475714285714" width="14" height="97.27524285714286" fill="#00756C"/>
+<rect x="415.59999999999997" y="58.81000714285713" width="14" height="87.18999285714287" fill="#00756C"/>
+<rect x="436.8" y="55.040650000000014" width="14" height="90.95934999999999" fill="#00756C"/>
+<rect x="458.0" y="68.81171785714285" width="14" height="77.18828214285715" fill="#B24B28"/>
+<rect x="479.2" y="82.72960499999999" width="14" height="63.27039500000001" fill="#B24B28"/>
+<line x1="29" y1="65.28571428571429" x2="500" y2="65.28571428571429" stroke="#19364F" stroke-width="1"/>
+<text x="37.0" y="164" fill="#496075" font-size="8" font-family="Segoe UI,Arial,sans-serif" font-weight="400">1</text>
+<text x="58.2" y="164" fill="#496075" font-size="8" font-family="Segoe UI,Arial,sans-serif" font-weight="400">2</text>
+<text x="79.4" y="164" fill="#496075" font-size="8" font-family="Segoe UI,Arial,sans-serif" font-weight="400">3</text>
+<text x="100.6" y="164" fill="#496075" font-size="8" font-family="Segoe UI,Arial,sans-serif" font-weight="400">4</text>
+<text x="121.8" y="164" fill="#496075" font-size="8" font-family="Segoe UI,Arial,sans-serif" font-weight="400">5</text>
+<text x="143.0" y="164" fill="#496075" font-size="8" font-family="Segoe UI,Arial,sans-serif" font-weight="400">6</text>
+<text x="164.2" y="164" fill="#496075" font-size="8" font-family="Segoe UI,Arial,sans-serif" font-weight="400">7</text>
+<text x="185.4" y="164" fill="#496075" font-size="8" font-family="Segoe UI,Arial,sans-serif" font-weight="400">8</text>
+<text x="206.6" y="164" fill="#496075" font-size="8" font-family="Segoe UI,Arial,sans-serif" font-weight="400">9</text>
+<text x="227.79999999999998" y="164" fill="#496075" font-size="8" font-family="Segoe UI,Arial,sans-serif" font-weight="400">10</text>
+<text x="249.0" y="164" fill="#496075" font-size="8" font-family="Segoe UI,Arial,sans-serif" font-weight="400">11</text>
+<text x="270.2" y="164" fill="#496075" font-size="8" font-family="Segoe UI,Arial,sans-serif" font-weight="400">12</text>
+<text x="291.4" y="164" fill="#496075" font-size="8" font-family="Segoe UI,Arial,sans-serif" font-weight="400">13</text>
+<text x="312.59999999999997" y="164" fill="#496075" font-size="8" font-family="Segoe UI,Arial,sans-serif" font-weight="400">14</text>
+<text x="333.8" y="164" fill="#496075" font-size="8" font-family="Segoe UI,Arial,sans-serif" font-weight="400">15</text>
+<text x="355.0" y="164" fill="#496075" font-size="8" font-family="Segoe UI,Arial,sans-serif" font-weight="400">16</text>
+<text x="376.2" y="164" fill="#496075" font-size="8" font-family="Segoe UI,Arial,sans-serif" font-weight="400">17</text>
+<text x="397.4" y="164" fill="#496075" font-size="8" font-family="Segoe UI,Arial,sans-serif" font-weight="400">18</text>
+<text x="418.59999999999997" y="164" fill="#496075" font-size="8" font-family="Segoe UI,Arial,sans-serif" font-weight="400">19</text>
+<text x="439.8" y="164" fill="#496075" font-size="8" font-family="Segoe UI,Arial,sans-serif" font-weight="400">20</text>
+<text x="461.0" y="164" fill="#496075" font-size="8" font-family="Segoe UI,Arial,sans-serif" font-weight="400">21</text>
+<text x="482.2" y="164" fill="#496075" font-size="8" font-family="Segoe UI,Arial,sans-serif" font-weight="400">22</text>
+</svg>

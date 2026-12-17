@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="234" viewBox="0 0 515.2755905511812 131">
+<rect x="0" y="0" width="515.2755905511812" height="131" fill="#F3F7FA"/>
+<text x="12" y="17" fill="#19364F" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="700">Полнота PASS по генотипу, %</text>
+<text x="12" y="41.25" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="400">SNP · гетерозиготы</text>
+<rect x="147" y="33.25" width="289" height="10" fill="#DFE9EF"/>
+<rect x="147" y="33.25" width="252.47588207449968" height="10" fill="#B24B28"/>
+<text x="446" y="41.25" fill="#B24B28" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="700">87,36%</text>
+<text x="12" y="65.75" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="400">SNP · гомозиготы ALT</text>
+<rect x="147" y="57.75" width="289" height="10" fill="#DFE9EF"/>
+<rect x="147" y="57.75" width="282.78807694513375" height="10" fill="#00756C"/>
+<text x="446" y="65.75" fill="#00756C" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="700">97,85%</text>
+<text x="12" y="90.25" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="400">INDEL · гетерозиготы</text>
+<rect x="147" y="82.25" width="289" height="10" fill="#DFE9EF"/>
+<rect x="147" y="82.25" width="224.32362264617194" height="10" fill="#B24B28"/>
+<text x="446" y="90.25" fill="#B24B28" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="700">77,62%</text>
+<text x="12" y="114.75" fill="#19364F" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="400">INDEL · гомозиготы ALT</text>
+<rect x="147" y="106.75" width="289" height="10" fill="#DFE9EF"/>
+<rect x="147" y="106.75" width="259.06088549584314" height="10" fill="#00756C"/>
+<text x="446" y="114.75" fill="#00756C" font-size="9.2" font-family="Segoe UI,Arial,sans-serif" font-weight="700">89,64%</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="229" viewBox="0 0 515.2755905511812 128">
+<rect x="0" y="0" width="515.2755905511812" height="128" fill="#F3F7FA"/>
+<text x="12" y="17" fill="#19364F" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="700">Изменение средней F1 после отбора PASS, процентные пункты</text>
+<text x="12" y="45" fill="#19364F" font-size="9.5" font-family="Segoe UI,Arial,sans-serif" font-weight="400">W1 · подбор</text>
+<rect x="288" y="35" width="105.13124999999928" height="12" fill="#00756C"/>
+<text x="440" y="45" fill="#00756C" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="700">+0,156</text>
+<text x="12" y="75" fill="#19364F" font-size="9.5" font-family="Segoe UI,Arial,sans-serif" font-weight="400">W2 · контроль</text>
+<rect x="150.06374999999787" y="65" width="137.93625000000213" height="12" fill="#B24B28"/>
+<text x="440" y="75" fill="#B24B28" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="700">−0,204</text>
+<text x="12" y="105" fill="#19364F" font-size="9.5" font-family="Segoe UI,Arial,sans-serif" font-weight="400">Аутосомы</text>
+<rect x="181.14750000000367" y="95" width="106.85249999999633" height="12" fill="#B24B28"/>
+<text x="440" y="105" fill="#B24B28" font-size="10" font-family="Segoe UI,Arial,sans-serif" font-weight="700">−0,158</text>
+<line x1="288" y1="27" x2="288" y2="114" stroke="#19364F" stroke-width="1"/>
+<text x="285" y="124" fill="#496075" font-size="8" font-family="Segoe UI,Arial,sans-serif" font-weight="400">0</text>
+</svg>
